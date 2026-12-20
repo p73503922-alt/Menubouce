@@ -1,0 +1,11 @@
+{
+  "geode": "v6.1.0",
+  "gd": {
+    "android": "2.2091"
+  },
+  "id": "menubounce.animation",
+  "name": "Menu Bounce",
+  "version": "v1.0.0",
+  "developer": "MenuBounce",
+  "description": "Animated main menu buttons"
+}
