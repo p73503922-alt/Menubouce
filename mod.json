@@ -1,11 +1,26 @@
 {
-  "geode": "v6.1.0",
+  "geode": "v6.0.0",
   "gd": {
     "android": "2.2091"
   },
-  "id": "menubounce.animation",
+  "id": "menubounce.buttons",
   "name": "Menu Bounce",
   "version": "v1.0.0",
   "developer": "MenuBounce",
-  "description": "Animated main menu buttons"
-}
+  "description": "Animated main menu buttons",
+  "tags": ["interface", "customization"],
+  "settings": {
+    "enabled": {
+      "name": "Enable animations",
+      "type": "bool",
+      "default": true
+    },
+    "strength": {
+      "name": "Effect strength",
+      "type": "float",
+      "default": 0.14,
+      "min": 0.05,
+      "max": 0.30
+    }
+  }
+} 
